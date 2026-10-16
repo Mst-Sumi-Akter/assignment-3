@@ -43,7 +43,7 @@ Problem - 02  Cycle or  Laptop
 
 এখন মন্টুর বাবার জন্য একটা প্রোগ্রাম লিখে দাও এবং মন্টু কি পাবে সেটা আউটপুট হিসেবে দেখাও
 
-Value of money ( 0 < number <=109 )
+Value of money ( 0 < number <= 10^9)
 
 Output (string) 
 
@@ -178,7 +178,7 @@ var fileName= "pdfData.jpg";
 
 Problem 05 - PH Email Generator
 
-{ name: string, roll: number,department: string  }
+{ name: string, roll: number, department: string  }
 
 
 উপরের অব্জেক্ট এর Structure টি লক্ষ্য করো।  ph university তে  পড়া student এর Data   student  নামের একটা ভ্যারিয়েবলে সেইভ করা আছে  ।  তোমাকে এমন একটা প্রোগ্রাম লিখতে হবে যেটা   student  অব্জেক্ট এর ডাটা এর উপর ভিত্তি করে  একটা ইমেইল  জেনারেট করে দেবে। ইমেইল টা হবে ঠিক নিচের স্ট্রাকচারে 
@@ -202,15 +202,15 @@ Value of  Student ( object )
 
 Output (string)
 
-{ name: "jhankar" , roll: 1014 ,department: "cse"  }
+{ name: "jhankar", roll: 1014, department: "cse"  }
 
 jhankar1014.cse@ph.ac.bd
 
-{ name: "monu" , roll: 99,department: "eee"  }
+{ name: "monu", roll: 99, department: "eee"  }
 
 monu99.eee@ph.ac.bd
 
-{ name: "mewo" , roll: 96 ,department: "cse"  }
+{ name: "mewo", roll: 96, department: "cse"  }
 
 mewo96.cse@ph.ac.bd
 
@@ -219,7 +219,7 @@ mewo96.cse@ph.ac.bd
 
 /** Problem 05 - ( PH Email Generator )  */
 
-var student= { name: "jhankar" , roll: 1014 ,department: "cse" };
+var student= { name: "jhankar" , roll: 1014 , department: "cse" };
 
 //write your code here
 
