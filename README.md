@@ -31,9 +31,6 @@ var area = 800;
 
 
 
-
-
-
 Problem - 02  Cycle or  Laptop
 
 মন্টূ  SSC পরীক্ষায় GPA 5 পেয়েছে ।  সে তার বাবার কাছে বায়না ধরেছে যে তাকে Cycle কিনে দিতে হবে কিংবা Laptop কিনে দিতে হবে।  মন্টুর বাবার  কাছে  যত টাকা আছে সেটা money নামে একটা ভ্যারিয়েবলে সেইভ করা আছে।  মন্টুর বাবা কিছু শর্তের ভিত্তি তে সিদ্ধান্ত নিবেন যে মন্টু কে কি কিনে দিবেন। 
@@ -67,8 +64,6 @@ Chocolate
 var money = 10000;
 
 //write your code here
-
-
 
 
 
@@ -115,8 +110,6 @@ Output ( string )
 var lastDay = 11 ;
 
 //write your code here
-
-
 
 
 
@@ -171,7 +164,6 @@ Delete
 var fileName= "pdfData.jpg";
 
 //write your code here
-
 
 
 
