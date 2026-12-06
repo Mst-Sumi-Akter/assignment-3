@@ -109,10 +109,6 @@ Output ( string )
 
 var lastDay = 11 ;
 
-//write your code here
-
-
-
 ## Problem 04 - Delete / Store 
 
 সুমনার পিসি তে অনেক অনেক ফাইল জমে গেছে। সুমনা pdf , docx ফাইল গুলো এবং যেসব ফাইলের নামের প্রথমে # আছে সেগুলো ছাড়া বাকী ফাইল  গুলো কে ডিলিট করে  দিতে চায়।  ফাইল এর  নাম fileName নামক ভ্যারিয়েবলে স্টোর করা আছে।   সুমনার জন্য একটা প্রোগ্রাম লিখে দাও  যেটা সুমনা কে নির্দেশনা দিবে ফাইল টি সে রাখবে না ডিলিট করবে। 
@@ -166,9 +162,7 @@ var fileName= "pdfData.jpg";
 //write your code here
 
 
-
-
-Problem 05 - PH Email Generator
+## Problem 05 - PH Email Generator
 
 { name: string, roll: number, department: string  }
 
@@ -214,11 +208,6 @@ mewo96.cse@ph.ac.bd
 var student= { name: "jhankar" , roll: 1014 , department: "cse" };
 
 //write your code here
-
-
-
-
-
 
 
 ## Problem 06:  Current Salary ( Challenge Problem ) 
