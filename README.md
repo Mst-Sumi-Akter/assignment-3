@@ -27,9 +27,6 @@ Output (number)
 
 var area = 800;
 
-//write your code here
-
-
 
 ## Problem - 02  Cycle or  Laptop
 
@@ -62,8 +59,6 @@ Chocolate
 /** Problem -02 ( Cycle or Laptop ) */
 
 var money = 10000;
-
-//write your code here
 
 
 
@@ -207,7 +202,7 @@ mewo96.cse@ph.ac.bd
 
 var student= { name: "jhankar" , roll: 1014 , department: "cse" };
 
-//write your code here
+
 
 
 ## Problem 06:  Current Salary ( Challenge Problem ) 
@@ -252,7 +247,7 @@ var experience = 30;
 
 var startingSalary = 45000;
 
-//write your code here
+
 
 
 
